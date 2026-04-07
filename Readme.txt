@@ -1,0 +1,6 @@
+- Want to download below csv using Python
+- Create a class
+- create a object of that class and call the obj.download(URL, path_to_download="data")
+- Only use python and libraries like request and other
+- Not to use Numpy and Pandas
+- https://raw.githubusercontent.com/datasciencedojo/datasets/refs/heads/master/titanic.csv
